@@ -1,0 +1,28 @@
+.reqired{
+	color:red;
+}
+  .teacherFormPalat{
+    background:#fff;
+    padding:20px;
+    margin:20px 10px;
+    border:1px solid #e6e6e6;
+    box-shadow: 5px 5px 5px #cfcfcf;
+  }
+
+ 
+/*========= Bootstrap Tabs ===============*/
+  .tabsStyles{
+  	background: #fff;
+    padding: 10px;
+    border: 1px solid #dddddd;
+    border-top: none;
+  }
+  .nav-tabs>li {
+    width: 33.3%;
+}
+/*========= Bootstrap Tabs ===============*/
+
+.ta-scroll-window{
+height: 200px;
+    overflow: auto;
+}

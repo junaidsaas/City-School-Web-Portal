@@ -1,0 +1,4 @@
+[13-Oct-2016 09:51:14 Asia/Karachi] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, boolean given in /home/pafiantr/public_html/cms/js/view/dashboard.php on line 10
+[13-Oct-2016 09:51:14 Asia/Karachi] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, boolean given in /home/pafiantr/public_html/cms/js/view/dashboard.php on line 18
+[13-Oct-2016 10:08:02 Asia/Karachi] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, boolean given in /home/pafiantr/public_html/cms/js/view/dashboard.php on line 10
+[13-Oct-2016 10:08:02 Asia/Karachi] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, boolean given in /home/pafiantr/public_html/cms/js/view/dashboard.php on line 18

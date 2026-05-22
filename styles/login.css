@@ -1,0 +1,23 @@
+body{
+	background-color: #193048;
+	width:70%;
+	margin:0 auto;
+}
+
+#input{
+	    border: 1px solid #c7c7c7;
+    border-radius: 2px;
+    color: #404040;
+    width:100%;
+}
+.signInTable tr td{
+	padding:8px 0px;
+}
+.textTable tr td{
+		padding:8px 2px;	
+}
+.check{
+	width:18px;
+	border:1px solid red;
+	height:18px;
+}

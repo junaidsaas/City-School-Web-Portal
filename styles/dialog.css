@@ -1,0 +1,26 @@
+	#confirmDialog{
+		width:300px;
+		height:120px;
+		text-align:center;
+		padding:20px 0px;
+	}
+	#bt{
+		font-size:12px;
+		background:#999;
+		padding:0px;
+	}
+	#bt a{
+		color:#000;
+		//border:1px solid red;
+		display:block;
+	}
+	#bt a:hover{
+		text-decoration:none;
+	}
+
+#dialogTabal{
+	font-size:12px;
+}
+.reqired{
+	color:red;
+}

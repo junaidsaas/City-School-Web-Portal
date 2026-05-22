@@ -1,0 +1,24 @@
+[06-Nov-2016 14:54:36 Asia/Karachi] PHP Notice:  Undefined index: refId_ct in /home/pafiantr/public_html/js/view/dashboard.php on line 24
+[08-Nov-2016 16:57:12 Asia/Karachi] PHP Notice:  Undefined index: refId_ct in /home/pafiantr/public_html/js/view/dashboard.php on line 24
+[29-Nov-2016 16:51:51 UTC] PHP Warning:  include(includes/cssLinksTheme.php): failed to open stream: No such file or directory in /home/pafiantr/public_html/js/view/student_report_card.php on line 13
+[29-Nov-2016 16:51:51 UTC] PHP Warning:  include(includes/cssLinksTheme.php): failed to open stream: No such file or directory in /home/pafiantr/public_html/js/view/student_report_card.php on line 13
+[29-Nov-2016 16:51:51 UTC] PHP Warning:  include(): Failed opening 'includes/cssLinksTheme.php' for inclusion (include_path='.:/opt/alt/php55/usr/share/pear:/opt/alt/php55/usr/share/php') in /home/pafiantr/public_html/js/view/student_report_card.php on line 13
+[29-Nov-2016 16:51:51 UTC] PHP Warning:  include(includes/ng-materialLinks.php): failed to open stream: No such file or directory in /home/pafiantr/public_html/js/view/student_report_card.php on line 17
+[29-Nov-2016 16:51:51 UTC] PHP Warning:  include(includes/ng-materialLinks.php): failed to open stream: No such file or directory in /home/pafiantr/public_html/js/view/student_report_card.php on line 17
+[29-Nov-2016 16:51:51 UTC] PHP Warning:  include(): Failed opening 'includes/ng-materialLinks.php' for inclusion (include_path='.:/opt/alt/php55/usr/share/pear:/opt/alt/php55/usr/share/php') in /home/pafiantr/public_html/js/view/student_report_card.php on line 17
+[29-Nov-2016 16:51:51 UTC] PHP Warning:  include(includes/sideNav.php): failed to open stream: No such file or directory in /home/pafiantr/public_html/js/view/student_report_card.php on line 121
+[29-Nov-2016 16:51:51 UTC] PHP Warning:  include(includes/sideNav.php): failed to open stream: No such file or directory in /home/pafiantr/public_html/js/view/student_report_card.php on line 121
+[29-Nov-2016 16:51:51 UTC] PHP Warning:  include(): Failed opening 'includes/sideNav.php' for inclusion (include_path='.:/opt/alt/php55/usr/share/pear:/opt/alt/php55/usr/share/php') in /home/pafiantr/public_html/js/view/student_report_card.php on line 121
+[29-Nov-2016 16:51:51 UTC] PHP Warning:  include(includes/topNavBar.php): failed to open stream: No such file or directory in /home/pafiantr/public_html/js/view/student_report_card.php on line 125
+[29-Nov-2016 16:51:51 UTC] PHP Warning:  include(includes/topNavBar.php): failed to open stream: No such file or directory in /home/pafiantr/public_html/js/view/student_report_card.php on line 125
+[29-Nov-2016 16:51:51 UTC] PHP Warning:  include(): Failed opening 'includes/topNavBar.php' for inclusion (include_path='.:/opt/alt/php55/usr/share/pear:/opt/alt/php55/usr/share/php') in /home/pafiantr/public_html/js/view/student_report_card.php on line 125
+[29-Nov-2016 16:51:51 UTC] PHP Warning:  include(includes/footer.php): failed to open stream: No such file or directory in /home/pafiantr/public_html/js/view/student_report_card.php on line 244
+[29-Nov-2016 16:51:51 UTC] PHP Warning:  include(includes/footer.php): failed to open stream: No such file or directory in /home/pafiantr/public_html/js/view/student_report_card.php on line 244
+[29-Nov-2016 16:51:51 UTC] PHP Warning:  include(): Failed opening 'includes/footer.php' for inclusion (include_path='.:/opt/alt/php55/usr/share/pear:/opt/alt/php55/usr/share/php') in /home/pafiantr/public_html/js/view/student_report_card.php on line 244
+[29-Nov-2016 16:51:51 UTC] PHP Warning:  include(includes/jsLinksThemes.php): failed to open stream: No such file or directory in /home/pafiantr/public_html/js/view/student_report_card.php on line 250
+[29-Nov-2016 16:51:51 UTC] PHP Warning:  include(includes/jsLinksThemes.php): failed to open stream: No such file or directory in /home/pafiantr/public_html/js/view/student_report_card.php on line 250
+[29-Nov-2016 16:51:51 UTC] PHP Warning:  include(): Failed opening 'includes/jsLinksThemes.php' for inclusion (include_path='.:/opt/alt/php55/usr/share/pear:/opt/alt/php55/usr/share/php') in /home/pafiantr/public_html/js/view/student_report_card.php on line 250
+[15-Jan-2017 15:56:11 Asia/Karachi] PHP Notice:  Undefined variable: internalcms in /home/pafiantr/public_html/js/view/dashboard_includes/administrator_dashboard.php on line 23
+[15-Jan-2017 15:56:11 Asia/Karachi] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, boolean given in /home/pafiantr/public_html/js/view/dashboard_includes/administrator_dashboard.php on line 28
+[22-May-2017 15:06:17 Asia/Karachi] PHP Notice:  Undefined index: refId_ct in /home/pafiantr/public_html/js/view/dashboard.php on line 24
+[22-May-2017 15:15:46 Asia/Karachi] PHP Notice:  Undefined index: refId_ct in /home/pafiantr/public_html/js/view/dashboard.php on line 24

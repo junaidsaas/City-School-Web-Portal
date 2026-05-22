@@ -1,0 +1,16 @@
+[10-Apr-2017 05:07:32 UTC] PHP Notice:  Undefined index: stuRegNo in /home/pafiantr/public_html/config/submitStudentAttendance.php on line 5
+[10-Apr-2017 05:07:32 UTC] PHP Notice:  Undefined index: status in /home/pafiantr/public_html/config/submitStudentAttendance.php on line 6
+[10-Apr-2017 05:07:32 UTC] PHP Notice:  Undefined index: stuRefId in /home/pafiantr/public_html/config/submitStudentAttendance.php on line 7
+[10-Apr-2017 05:07:32 UTC] PHP Notice:  Undefined index: attDate in /home/pafiantr/public_html/config/submitStudentAttendance.php on line 8
+[10-Apr-2017 05:07:32 UTC] PHP Notice:  Undefined index: attTime in /home/pafiantr/public_html/config/submitStudentAttendance.php on line 9
+[10-Apr-2017 05:07:32 UTC] PHP Notice:  Undefined index: stuClass in /home/pafiantr/public_html/config/submitStudentAttendance.php on line 10
+[10-Apr-2017 05:07:32 UTC] PHP Notice:  Undefined index: stuSection in /home/pafiantr/public_html/config/submitStudentAttendance.php on line 11
+[10-Apr-2017 05:07:32 UTC] PHP Warning:  Invalid argument supplied for foreach() in /home/pafiantr/public_html/config/submitStudentAttendance.php on line 14
+[10-Apr-2017 05:07:52 UTC] PHP Notice:  Undefined index: stuRegNo in /home/pafiantr/public_html/config/submitStudentAttendance.php on line 5
+[10-Apr-2017 05:07:52 UTC] PHP Notice:  Undefined index: status in /home/pafiantr/public_html/config/submitStudentAttendance.php on line 6
+[10-Apr-2017 05:07:52 UTC] PHP Notice:  Undefined index: stuRefId in /home/pafiantr/public_html/config/submitStudentAttendance.php on line 7
+[10-Apr-2017 05:07:52 UTC] PHP Notice:  Undefined index: attDate in /home/pafiantr/public_html/config/submitStudentAttendance.php on line 8
+[10-Apr-2017 05:07:52 UTC] PHP Notice:  Undefined index: attTime in /home/pafiantr/public_html/config/submitStudentAttendance.php on line 9
+[10-Apr-2017 05:07:52 UTC] PHP Notice:  Undefined index: stuClass in /home/pafiantr/public_html/config/submitStudentAttendance.php on line 10
+[10-Apr-2017 05:07:52 UTC] PHP Notice:  Undefined index: stuSection in /home/pafiantr/public_html/config/submitStudentAttendance.php on line 11
+[10-Apr-2017 05:07:52 UTC] PHP Warning:  Invalid argument supplied for foreach() in /home/pafiantr/public_html/config/submitStudentAttendance.php on line 14

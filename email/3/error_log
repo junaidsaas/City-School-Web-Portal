@@ -1,0 +1,288 @@
+[06-Dec-2016 05:59:56 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 05:59:56 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 06:06:16 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 06:06:16 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 06:06:53 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 06:06:53 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 06:10:12 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 06:10:12 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 06:11:57 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 06:11:57 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 06:12:12 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 06:12:12 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 06:15:17 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 06:15:17 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 06:15:55 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 06:15:55 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 06:16:27 America/New_York] PHP Warning:  fputs() expects parameter 1 to be resource, integer given in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.smtp.php on line 212
+[06-Dec-2016 06:17:05 America/New_York] PHP Warning:  fputs() expects parameter 1 to be resource, integer given in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.smtp.php on line 212
+[06-Dec-2016 06:17:51 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 06:17:51 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 06:19:01 America/New_York] PHP Warning:  fputs() expects parameter 1 to be resource, integer given in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.smtp.php on line 212
+[06-Dec-2016 06:19:02 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 06:19:02 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 06:20:12 America/New_York] PHP Warning:  fputs() expects parameter 1 to be resource, integer given in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.smtp.php on line 212
+[06-Dec-2016 06:20:59 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 06:20:59 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 06:21:44 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 06:21:44 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 06:22:09 America/New_York] PHP Warning:  fputs() expects parameter 1 to be resource, integer given in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.smtp.php on line 212
+[06-Dec-2016 06:42:31 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 06:42:31 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 07:17:28 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 07:17:28 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 22:27:03 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 22:27:03 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 22:29:03 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 22:29:03 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 22:30:19 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 22:30:19 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 22:30:50 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 22:30:50 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 22:32:00 America/New_York] PHP Warning:  fputs() expects parameter 1 to be resource, integer given in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.smtp.php on line 212
+[06-Dec-2016 22:32:11 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 22:32:11 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 22:33:21 America/New_York] PHP Warning:  fputs() expects parameter 1 to be resource, integer given in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.smtp.php on line 212
+[06-Dec-2016 22:33:36 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 22:33:36 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 22:34:46 America/New_York] PHP Warning:  fputs() expects parameter 1 to be resource, integer given in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.smtp.php on line 212
+[06-Dec-2016 22:34:58 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 22:34:58 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 22:35:52 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 22:35:52 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 22:36:08 America/New_York] PHP Warning:  fputs() expects parameter 1 to be resource, integer given in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.smtp.php on line 212
+[06-Dec-2016 22:36:43 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 22:36:43 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 22:37:36 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 22:37:36 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 22:37:56 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 22:37:56 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 22:38:14 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 22:38:14 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 22:39:24 America/New_York] PHP Warning:  fputs() expects parameter 1 to be resource, integer given in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.smtp.php on line 212
+[06-Dec-2016 22:46:18 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 22:46:18 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 22:47:31 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 22:47:31 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 22:48:22 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 22:48:22 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 22:48:47 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 22:48:47 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 22:49:37 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 22:49:37 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 22:49:55 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 22:49:55 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 22:54:04 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 22:54:04 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 22:56:21 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 22:56:21 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 22:59:28 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 22:59:28 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 23:00:25 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 23:00:25 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 23:00:47 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 23:00:47 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 23:02:32 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 23:02:32 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 23:03:43 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 23:03:43 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 23:19:17 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 23:19:17 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 23:21:32 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 23:21:32 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 23:39:58 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 23:39:58 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[06-Dec-2016 23:43:52 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[06-Dec-2016 23:43:52 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[08-Dec-2016 03:55:36 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[08-Dec-2016 03:55:36 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[14-Dec-2016 02:14:23 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[14-Dec-2016 02:14:23 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[14-Dec-2016 02:14:43 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[14-Dec-2016 02:14:43 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[14-Dec-2016 02:14:56 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[14-Dec-2016 02:14:56 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[19-Dec-2016 04:09:10 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[19-Dec-2016 04:09:10 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[19-Dec-2016 04:11:46 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[19-Dec-2016 04:11:46 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[19-Dec-2016 04:16:16 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[19-Dec-2016 04:16:16 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[19-Dec-2016 04:16:52 America/New_York] PHP Warning:  fputs() expects parameter 1 to be resource, integer given in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.smtp.php on line 212
+[19-Dec-2016 04:18:17 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[19-Dec-2016 04:18:17 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[19-Dec-2016 04:18:38 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[19-Dec-2016 04:18:38 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[19-Dec-2016 04:19:11 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[19-Dec-2016 04:19:11 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[19-Dec-2016 04:21:41 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[19-Dec-2016 04:21:41 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[19-Dec-2016 04:22:01 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[19-Dec-2016 04:22:01 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[19-Dec-2016 04:22:41 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[19-Dec-2016 04:22:41 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[19-Dec-2016 04:23:34 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[19-Dec-2016 04:23:34 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[19-Dec-2016 04:25:04 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[19-Dec-2016 04:25:04 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[19-Dec-2016 04:25:48 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[19-Dec-2016 04:25:48 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[19-Dec-2016 04:26:57 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[19-Dec-2016 04:26:57 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[19-Dec-2016 04:27:00 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[19-Dec-2016 04:27:00 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[19-Dec-2016 04:27:14 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[19-Dec-2016 04:27:14 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[19-Dec-2016 04:27:16 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[19-Dec-2016 04:27:16 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[19-Dec-2016 04:28:01 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[19-Dec-2016 04:28:01 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[19-Dec-2016 04:29:15 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[19-Dec-2016 04:29:15 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[19-Dec-2016 04:29:50 America/New_York] PHP Warning:  fputs() expects parameter 1 to be resource, integer given in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.smtp.php on line 212
+[19-Dec-2016 04:30:33 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[19-Dec-2016 04:30:33 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[19-Dec-2016 04:33:16 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[19-Dec-2016 04:33:16 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[19-Dec-2016 04:34:41 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[19-Dec-2016 04:34:41 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[19-Dec-2016 04:35:51 America/New_York] PHP Warning:  fputs() expects parameter 1 to be resource, integer given in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.smtp.php on line 212
+[19-Dec-2016 04:42:23 America/New_York] PHP Notice:  Undefined variable: kma123 in /home/efsowuit/public_html/email/3/index.php on line 59
+[19-Dec-2016 04:42:23 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[19-Dec-2016 04:42:23 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[19-Dec-2016 04:42:30 America/New_York] PHP Notice:  Undefined variable: kma123 in /home/efsowuit/public_html/email/3/index.php on line 59
+[19-Dec-2016 04:42:30 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[19-Dec-2016 04:42:30 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[19-Dec-2016 04:43:52 America/New_York] PHP Notice:  Undefined variable: kma123 in /home/efsowuit/public_html/email/3/index.php on line 59
+[19-Dec-2016 04:43:52 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[19-Dec-2016 04:43:52 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[19-Dec-2016 04:44:16 America/New_York] PHP Notice:  Undefined variable: kma123 in /home/efsowuit/public_html/email/3/index.php on line 59
+[19-Dec-2016 04:44:16 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[19-Dec-2016 04:44:16 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[19-Dec-2016 04:46:25 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[19-Dec-2016 04:46:25 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[19-Dec-2016 05:36:06 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[19-Dec-2016 05:36:06 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[19-Dec-2016 05:42:01 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[19-Dec-2016 05:42:01 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[19-Dec-2016 05:43:19 America/New_York] PHP Notice:  Undefined variable: kma123 in /home/efsowuit/public_html/email/3/index.php on line 45
+[19-Dec-2016 05:43:19 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[19-Dec-2016 05:43:19 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[19-Dec-2016 05:45:50 America/New_York] PHP Parse error:  syntax error, unexpected T_STRING in /home/efsowuit/public_html/email/3/index.php on line 45
+[19-Dec-2016 05:45:53 America/New_York] PHP Parse error:  syntax error, unexpected T_STRING in /home/efsowuit/public_html/email/3/index.php on line 45
+[19-Dec-2016 05:46:02 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[19-Dec-2016 05:46:02 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[19-Dec-2016 05:46:27 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[19-Dec-2016 05:46:27 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[19-Dec-2016 05:47:19 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[19-Dec-2016 05:47:19 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[21-Dec-2016 02:52:52 America/New_York] PHP Notice:  Undefined variable: path in /home/efsowuit/public_html/email/3/index.php on line 105
+[21-Dec-2016 02:53:18 America/New_York] PHP Notice:  Undefined variable: path in /home/efsowuit/public_html/email/3/index.php on line 105
+[21-Dec-2016 02:54:04 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[21-Dec-2016 02:54:04 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[19-Jan-2017 02:42:36 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1471
+[19-Jan-2017 02:42:36 America/New_York] PHP Deprecated:  Function set_magic_quotes_runtime() is deprecated in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.phpmailer.php on line 1475
+[19-Jan-2017 02:47:53 America/New_York] PHP Notice:  Undefined variable: companyLogo in /home/efsowuit/public_html/email/3/index.php on line 69
+[19-Jan-2017 02:47:53 America/New_York] PHP Notice:  Undefined variable: companyWebSitecontactus in /home/efsowuit/public_html/email/3/index.php on line 71
+[19-Jan-2017 02:47:53 America/New_York] PHP Notice:  Undefined variable: facebook in /home/efsowuit/public_html/email/3/index.php on line 71
+[19-Jan-2017 02:47:53 America/New_York] PHP Notice:  Undefined variable: twitter in /home/efsowuit/public_html/email/3/index.php on line 71
+[19-Jan-2017 02:47:53 America/New_York] PHP Notice:  Undefined variable: youtube in /home/efsowuit/public_html/email/3/index.php on line 75
+[19-Jan-2017 02:49:03 America/New_York] PHP Notice:  Undefined variable: companyLogo in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 02:49:03 America/New_York] PHP Notice:  Undefined variable: product_id in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 02:49:03 America/New_York] PHP Notice:  Undefined variable: singlepaymentdate1 in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 02:49:03 America/New_York] PHP Notice:  Undefined variable: singlepaymentdate2 in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 02:49:03 America/New_York] PHP Notice:  Undefined variable: singlepaymentdate3 in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 02:49:03 America/New_York] PHP Notice:  Undefined variable: singlepaymentdate4 in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 02:49:03 America/New_York] PHP Notice:  Undefined variable: singlepaymentyear1 in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 02:49:03 America/New_York] PHP Notice:  Undefined variable: singlepaymentyear2 in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 02:49:03 America/New_York] PHP Notice:  Undefined variable: singledebitamount in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 02:49:03 America/New_York] PHP Notice:  Undefined variable: recurringpaymentdate1 in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 02:49:03 America/New_York] PHP Notice:  Undefined variable: recurringpaymentdate2 in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 02:49:03 America/New_York] PHP Notice:  Undefined variable: recurringpaymentmonth3 in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 02:49:03 America/New_York] PHP Notice:  Undefined variable: recurringpaymentmonth4 in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 02:49:03 America/New_York] PHP Notice:  Undefined variable: recurringpaymentyear5 in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 02:49:03 America/New_York] PHP Notice:  Undefined variable: recurringpaymentyear6 in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 02:49:03 America/New_York] PHP Notice:  Undefined variable: recurringdebitamount in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 02:49:03 America/New_York] PHP Notice:  Undefined variable: specificperiod in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 02:49:03 America/New_York] PHP Notice:  Undefined variable: specificpaymentterm in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 02:49:03 America/New_York] PHP Notice:  Undefined variable: paymenttermdebitamount1 in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 02:49:03 America/New_York] PHP Notice:  Undefined variable: paymenttermdebitamount2 in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 02:49:03 America/New_York] PHP Notice:  Undefined variable: user_id in /home/efsowuit/public_html/email/3/index.php on line 75
+[19-Jan-2017 02:49:03 America/New_York] PHP Notice:  Undefined variable: companyWebSitecontactus in /home/efsowuit/public_html/email/3/index.php on line 77
+[19-Jan-2017 02:49:03 America/New_York] PHP Notice:  Undefined variable: facebook in /home/efsowuit/public_html/email/3/index.php on line 77
+[19-Jan-2017 02:49:03 America/New_York] PHP Notice:  Undefined variable: twitter in /home/efsowuit/public_html/email/3/index.php on line 77
+[19-Jan-2017 02:49:03 America/New_York] PHP Notice:  Undefined variable: youtube in /home/efsowuit/public_html/email/3/index.php on line 81
+[19-Jan-2017 04:48:47 America/New_York] PHP Notice:  Undefined variable: companyLogo in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 04:48:47 America/New_York] PHP Notice:  Undefined variable: product_id in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 04:48:47 America/New_York] PHP Notice:  Undefined variable: singlepaymentdate1 in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 04:48:47 America/New_York] PHP Notice:  Undefined variable: singlepaymentdate2 in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 04:48:47 America/New_York] PHP Notice:  Undefined variable: singlepaymentdate3 in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 04:48:47 America/New_York] PHP Notice:  Undefined variable: singlepaymentdate4 in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 04:48:47 America/New_York] PHP Notice:  Undefined variable: singlepaymentyear1 in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 04:48:47 America/New_York] PHP Notice:  Undefined variable: singlepaymentyear2 in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 04:48:47 America/New_York] PHP Notice:  Undefined variable: singledebitamount in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 04:48:47 America/New_York] PHP Notice:  Undefined variable: recurringpaymentdate1 in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 04:48:47 America/New_York] PHP Notice:  Undefined variable: recurringpaymentdate2 in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 04:48:47 America/New_York] PHP Notice:  Undefined variable: recurringpaymentmonth3 in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 04:48:47 America/New_York] PHP Notice:  Undefined variable: recurringpaymentmonth4 in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 04:48:47 America/New_York] PHP Notice:  Undefined variable: recurringpaymentyear5 in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 04:48:47 America/New_York] PHP Notice:  Undefined variable: recurringpaymentyear6 in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 04:48:47 America/New_York] PHP Notice:  Undefined variable: recurringdebitamount in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 04:48:47 America/New_York] PHP Notice:  Undefined variable: specificperiod in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 04:48:47 America/New_York] PHP Notice:  Undefined variable: specificpaymentterm in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 04:48:47 America/New_York] PHP Notice:  Undefined variable: paymenttermdebitamount1 in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 04:48:47 America/New_York] PHP Notice:  Undefined variable: paymenttermdebitamount2 in /home/efsowuit/public_html/email/3/index.php on line 52
+[19-Jan-2017 04:48:47 America/New_York] PHP Notice:  Undefined variable: user_id in /home/efsowuit/public_html/email/3/index.php on line 75
+[19-Jan-2017 04:48:47 America/New_York] PHP Notice:  Undefined variable: facebook in /home/efsowuit/public_html/email/3/index.php on line 75
+[19-Jan-2017 04:48:47 America/New_York] PHP Notice:  Undefined variable: twitter in /home/efsowuit/public_html/email/3/index.php on line 75
+[19-Jan-2017 04:48:47 America/New_York] PHP Notice:  Undefined variable: youtube in /home/efsowuit/public_html/email/3/index.php on line 78
+[06-Mar-2017 00:58:45 America/New_York] PHP Warning:  fputs() expects parameter 1 to be resource, integer given in /home/efsowuit/public_html/email/3/PHPMailer_v5.1/class.smtp.php on line 212
+[06-Mar-2017 03:11:11 America/New_York] PHP Warning:  pathinfo() expects at least 1 parameter, 0 given in /home/efsowuit/public_html/email/3/index.php on line 3
+[06-Mar-2017 08:57:17 UTC] PHP Notice:  Undefined variable: companyLogo in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:57:17 UTC] PHP Notice:  Undefined variable: product_id in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:57:17 UTC] PHP Notice:  Undefined variable: singlepaymentdate1 in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:57:17 UTC] PHP Notice:  Undefined variable: singlepaymentdate2 in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:57:17 UTC] PHP Notice:  Undefined variable: singlepaymentdate3 in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:57:17 UTC] PHP Notice:  Undefined variable: singlepaymentdate4 in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:57:17 UTC] PHP Notice:  Undefined variable: singlepaymentyear1 in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:57:17 UTC] PHP Notice:  Undefined variable: singlepaymentyear2 in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:57:17 UTC] PHP Notice:  Undefined variable: singledebitamount in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:57:17 UTC] PHP Notice:  Undefined variable: recurringpaymentdate1 in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:57:17 UTC] PHP Notice:  Undefined variable: recurringpaymentdate2 in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:57:17 UTC] PHP Notice:  Undefined variable: recurringpaymentmonth3 in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:57:17 UTC] PHP Notice:  Undefined variable: recurringpaymentmonth4 in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:57:17 UTC] PHP Notice:  Undefined variable: recurringpaymentyear5 in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:57:17 UTC] PHP Notice:  Undefined variable: recurringpaymentyear6 in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:57:17 UTC] PHP Notice:  Undefined variable: recurringdebitamount in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:57:17 UTC] PHP Notice:  Undefined variable: specificperiod in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:57:17 UTC] PHP Notice:  Undefined variable: specificpaymentterm in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:57:17 UTC] PHP Notice:  Undefined variable: paymenttermdebitamount1 in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:57:17 UTC] PHP Notice:  Undefined variable: paymenttermdebitamount2 in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:57:17 UTC] PHP Notice:  Undefined variable: user_id in /home/pafiantr/public_html/email/3/index.php on line 78
+[06-Mar-2017 08:57:17 UTC] PHP Notice:  Undefined variable: facebook in /home/pafiantr/public_html/email/3/index.php on line 78
+[06-Mar-2017 08:57:17 UTC] PHP Notice:  Undefined variable: twitter in /home/pafiantr/public_html/email/3/index.php on line 78
+[06-Mar-2017 08:57:17 UTC] PHP Notice:  Undefined variable: youtube in /home/pafiantr/public_html/email/3/index.php on line 81
+[06-Mar-2017 08:59:41 UTC] PHP Notice:  Undefined variable: companyLogo in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:59:41 UTC] PHP Notice:  Undefined variable: product_id in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:59:41 UTC] PHP Notice:  Undefined variable: singlepaymentdate1 in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:59:41 UTC] PHP Notice:  Undefined variable: singlepaymentdate2 in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:59:41 UTC] PHP Notice:  Undefined variable: singlepaymentdate3 in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:59:41 UTC] PHP Notice:  Undefined variable: singlepaymentdate4 in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:59:41 UTC] PHP Notice:  Undefined variable: singlepaymentyear1 in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:59:41 UTC] PHP Notice:  Undefined variable: singlepaymentyear2 in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:59:41 UTC] PHP Notice:  Undefined variable: singledebitamount in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:59:41 UTC] PHP Notice:  Undefined variable: recurringpaymentdate1 in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:59:41 UTC] PHP Notice:  Undefined variable: recurringpaymentdate2 in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:59:41 UTC] PHP Notice:  Undefined variable: recurringpaymentmonth3 in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:59:41 UTC] PHP Notice:  Undefined variable: recurringpaymentmonth4 in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:59:41 UTC] PHP Notice:  Undefined variable: recurringpaymentyear5 in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:59:41 UTC] PHP Notice:  Undefined variable: recurringpaymentyear6 in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:59:41 UTC] PHP Notice:  Undefined variable: recurringdebitamount in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:59:41 UTC] PHP Notice:  Undefined variable: specificperiod in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:59:41 UTC] PHP Notice:  Undefined variable: specificpaymentterm in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:59:41 UTC] PHP Notice:  Undefined variable: paymenttermdebitamount1 in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:59:41 UTC] PHP Notice:  Undefined variable: paymenttermdebitamount2 in /home/pafiantr/public_html/email/3/index.php on line 55
+[06-Mar-2017 08:59:41 UTC] PHP Notice:  Undefined variable: user_id in /home/pafiantr/public_html/email/3/index.php on line 78
+[06-Mar-2017 08:59:41 UTC] PHP Notice:  Undefined variable: facebook in /home/pafiantr/public_html/email/3/index.php on line 78
+[06-Mar-2017 08:59:41 UTC] PHP Notice:  Undefined variable: twitter in /home/pafiantr/public_html/email/3/index.php on line 78
+[06-Mar-2017 08:59:41 UTC] PHP Notice:  Undefined variable: youtube in /home/pafiantr/public_html/email/3/index.php on line 81

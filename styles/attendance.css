@@ -1,0 +1,53 @@
+	.absent{
+    background:#c00000;
+    color:#fff;
+    display: block;
+    margin: -9px;
+    margin-top: -26px;
+    padding: 9px;
+    padding-left: 9px;
+}
+.present{
+    background:#00b050;
+    color:#000;
+    display: block;
+    margin: -9px;
+    margin-top: -26px;
+    padding: 9px;
+    padding-left: 9px;
+}
+.exemption{
+    background:#c63405;
+    color:#000;
+    display: block;
+    margin: -9px;
+    margin-top: -26px;
+    padding: 9px;
+    padding-left: 9px;
+}
+
+.leave{
+    background:yellow;
+    color:#000;
+    display: block;
+    margin: -9px;
+    margin-top: -26px;
+    padding: 9px;
+    padding-left: 9px;
+}
+.late{
+    background:orange;
+    color:#000;
+    display: block;
+    margin: -9px;
+    margin-top: -26px;
+    padding: 9px;
+    padding-left: 9px;
+}
+
+.colorWorkingDays{
+    background:#ffffcc;
+    color:#000;
+  } 
+
+

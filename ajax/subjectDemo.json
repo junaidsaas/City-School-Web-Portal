@@ -1,0 +1,91 @@
+[
+	{
+		"srNo":"1",
+		"teacherName":"Kashif",
+		"section":"A",
+		"subjects":"Computers",
+		"class":"10th",
+		"email": "kashiffazak99@gmail.com"
+	},
+		{
+		"srNo":"2",
+		"teacherName":"Danish",
+		"section":"A",
+		"subjects":"Multimedia",
+		"class":"2nd Year",
+		"email": "danish_fo@gmail.com"
+	},
+		{
+		"srNo":"3",
+		"Img":"",
+		"teacherName":"Yasmeen",
+		"section":"C",
+		"subjects":"Science",
+		"class":"10th",
+		"email": "yasmeen99@hotmail.com"
+	},
+		{
+		"srNo":"4",
+		"Img":"",
+		"teacherName":"Siddiq",
+		"section":"D",
+		"subjects":"Accounting",
+		"class":"1st Year",
+		"email": "siddiq_da@gmail.com"
+	},
+		{
+		"srNo":"5",
+		"Img":"",
+		"teacherName":"Kulsum",
+		"section":"A",
+		"subjects":"English",
+		"class":"5th",
+		"email": "kulsum2016@gmail.com"
+	},
+		{
+		"srNo":"6",
+		"Img":"",
+		"teacherName":"Arsalan",
+		"section":"C",
+		"subjects":"Science",
+		"class":"6th",
+		"email": "arsalan@gmail.com"
+	},
+		{
+		"srNo":"7",
+		"Img":"",
+		"teacherName":"Mushtaq",
+		"section":"F",
+		"subjects":"Urdu",
+		"class":"8th",
+		"email": "mushtaq100@gmail.com"
+	},
+		{
+		"srNo":"8",
+		"Img":"",
+		"teacherName":"Sobia",
+		"section":"A",
+		"subjects":"Computer Science",
+		"class":"9th",
+		"email": "sobia@gmail.com"
+	},
+		{
+		"srNo":"9",
+		"Img":"",
+		"teacherName":"Hammad",
+		"section":"S",
+		"subjects":"Urdu",
+		"class":"1st",
+		"email": "hammadkhan@gmail.com"
+	},
+		{
+		"srNo":"10",
+		"Img":"",
+		"teacherName":"Harris",
+		"section":"A",
+		"subjects":"Programming",
+		"class":"12th",
+		"email": "harris@gmail.com"
+	}
+
+	]

@@ -1,0 +1,104 @@
+[
+	{
+		"regNo":"10001",
+		"studentImg":"",
+		"studentName":"Kashif",
+		"fName":"Fazal",
+		"class":"10th",
+		"section":"A",
+		"gender":"Male",
+		"phone": "0312-4578978"
+	},
+	{
+		"regNo":"10002",
+		"studentImg":"",
+		"studentName":"Danish",
+		"fName":"Mushtaq",
+		"class":"9th",
+		"section":"C",
+		"gender":"Male",
+		"phone": "0315-4487978"
+	},
+	{
+		"regNo":"10003",
+		"studentImg":"",
+		"studentName":"Faizan",
+		"fName":"Iqbal",
+		"class":"8th",
+		"section":"B",
+		"gender":"Male",
+		"phone": "0311-4547978"
+	},
+	{
+		"regNo":"10004",
+		"studentImg":"",
+		"studentName":"Yasmeen",
+		"fName":"Yousuf",
+		"class":"7th",
+		"section":"A",
+		"gender":"Female",
+		"phone": "0319-4798978"
+	},
+	{
+		"regNo":"10005",
+		"studentImg":"",
+		"studentName":"Arsalan",
+		"fName":"Shabbir",
+		"class":"10th",
+		"section":"A",
+		"gender":"Male",
+		"phone": "0334-2338345"
+	},
+	{
+		"regNo":"10006",
+		"studentImg":"",
+		"studentName":"Kashif",
+		"fName":"Yousuf",
+		"class":"5th",
+		"section":"B",
+		"gender":"Male",
+		"phone": "0314-4522932"
+	},
+	{
+		"regNo":"10007",
+		"studentImg":"",
+		"studentName":"Harris",
+		"fName":"Hassan",
+		"class":"10th",
+		"section":"A",
+		"gender":"Male",
+		"phone": "0312-4578978"
+	},
+
+	{
+		"regNo":"10008",
+		"studentImg":"",
+		"studentName":"Farzan",
+		"fName":"Yaseen",
+		"class":"8th",
+		"section":"A",
+		"gender":"Male",
+		"phone": "0312-45345475"
+	},
+	{
+		"regNo":"10009",
+		"studentImg":"",
+		"studentName":"Hammad",
+		"fName":"Jawaid",
+		"class":"2nd",
+		"section":"A",
+		"gender":"Male",
+		"phone": "0312-34687246"
+	},
+	{
+		"regNo":"10010",
+		"studentImg":"",
+		"studentName":"Kulsum",
+		"fName":"Jawaid",
+		"class":"10th",
+		"section":"A",
+		"gender":"Male",
+		"phone": "0312-4677934"
+	}							
+
+	]

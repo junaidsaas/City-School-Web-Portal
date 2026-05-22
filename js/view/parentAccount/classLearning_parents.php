@@ -1,0 +1,48 @@
+<!--Top Heading out of Row Class-->
+<h1 style="margin-top:65px;color:#7387a8">Class Learning</h1>
+<hr/>
+<!--/Top Heading out of Row Class-->
+
+
+
+
+<div class="teacherFormPalat">
+
+	<div class="row">
+		<div class="col-md-3 col-sm-6 col-xs-12">
+			<label>Search by Month:</label>
+			<input type="text" ng-model="classSearch.month" class="form-control" placeholder="e.g. August, 2017">
+		</div><!--End Col-md-3-->
+		<div class="col-md-3 col-sm-6 col-xs-12">
+			<label>Search by Class:</label>
+			<input type="text" ng-model="classSearch.class" class="form-control">
+		</div><!--End Col-md-3-->
+		<div class="col-md-3 col-sm-6 col-xs-12"></div><!--End Col-md-3-->
+		<div class="col-md-3 col-sm-6 col-xs-12"></div><!--End Col-md-3-->
+	</div><!--end Row-->
+
+	<hr/>
+
+	<table class="table table-striped" style="font-size:12px">
+		<tr style="background:#e9e9ea;">
+			<th width="5%">Sr.</th>
+			<th width="10%">Subject</th>
+			<th width="25%">Topic</th>
+			<th width="25%">Details</th>
+			<th width="10%">Month</th>
+			<th width="10%">Week</th>
+			<th width="10%">Class</th>
+			<th width="5%">Resource</th>
+		</tr>
+		<tr ng-repeat="data in classLearningArr | filter : classSearch">
+			<td>{{$index+1}}</td>
+			<td>{{data.subject}}</td>
+			<td>{{data.topic}}</td>
+			<td>{{data.details}}</td>
+			<td>{{data.month}}</td>
+			<td>{{data.week}}</td>
+			<td>{{data.class}}</td>
+ 			<td align="center"><a href="uploads/classLearning/{{data.file}}" download="{{data.file}}">Click To Download</a> </td>
+		</tr>
+	</table>
+</div><!--End teacherFormPalat-->

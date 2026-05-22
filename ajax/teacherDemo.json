@@ -1,0 +1,113 @@
+[
+	{
+		"employee":"10001",
+		"Img":"",
+		"teacherName":"Kashif",
+		"section":"A",
+		"subjects":"Computers",
+		"class":"10th",
+		"phone":"-",
+		"mobile":"0315-2048416",
+		"email": "kashiffazak99@gmail.com"
+	},
+		{
+		"employee":"10002",
+		"Img":"",
+		"teacherName":"Danish",
+		"section":"C",
+		"subjects":"Multimedia",
+		"class":"2nd Year",
+		"phone":"021-34877975",
+		"mobile":"0315-2058416",
+		"email": "danish_fo@gmail.com"
+	},
+		{
+		"employee":"10003",
+		"Img":"",
+		"teacherName":"Yasmeen",
+		"section":"D",
+		"subjects":"Science",
+		"class":"10th",
+		"phone":"021-34466799",
+		"mobile":"0133-4677985",
+		"email": "yasmeen99@hotmail.com"
+	},
+		{
+		"employee":"10004",
+		"Img":"",
+		"teacherName":"Siddiq",
+		"section":"A",
+		"subjects":"Accounting",
+		"class":"1st Year",
+		"phone":"021-34466555",
+		"mobile":"0315-4455888",
+		"email": "siddiq_da@gmail.com"
+	},
+		{
+		"employee":"10005",
+		"Img":"",
+		"teacherName":"Kulsum",
+		"section":"A",
+		"subjects":"English",
+		"class":"5th",
+		"phone":"021-4466777",
+		"mobile":"0315-2034779",
+		"email": "kulsum2016@gmail.com"
+	},
+		{
+		"employee":"10006",
+		"Img":"",
+		"teacherName":"Arsalan",
+		"section":"B",
+		"subjects":"Science",
+		"class":"6th",
+		"phone":"-",
+		"mobile":"0311-4455666",
+		"email": "arsalan@gmail.com"
+	},
+		{
+		"employee":"10007",
+		"Img":"",
+		"teacherName":"Mushtaq",
+		"section":"D",
+		"subjects":"Urdu",
+		"class":"8th",
+		"phone":"-",
+		"mobile":"0311-7474466",
+		"email": "mushtaq100@gmail.com"
+	},
+		{
+		"employee":"10008",
+		"Img":"",
+		"teacherName":"Sobia",
+		"section":"A",
+		"subjects":"Computer Science",
+		"class":"9th",
+		"phone":"-",
+		"mobile":"0344-29786445",
+		"email": "sobia@gmail.com"
+	},
+		{
+		"employee":"10009",
+		"Img":"",
+		"teacherName":"Hammad",
+		"section":"S",
+		"subjects":"Urdu",
+		"class":"1st",
+		"phone":"-",
+		"mobile":"0316-4477888",
+		"email": "hammadkhan@gmail.com"
+	},
+		{
+		"employee":"10010",
+		"Img":"",
+		"teacherName":"Harris",
+		"section":"A",
+		"subjects":"Programming",
+		"class":"12th",
+		"phone":"-",
+		"mobile":"0315-2048416",
+		"email": "harris@gmail.com"
+	}
+
+	]

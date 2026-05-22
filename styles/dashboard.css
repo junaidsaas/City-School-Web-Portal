@@ -1,0 +1,17 @@
+.tile-stats-student-custom{background:#ec432a;color:#fff;opacity:0.8;border:none}
+.tile-stats-student-custom:hover{opacity:1;box-shadow:3px 3px 3px #999;}
+
+.tile-stats-teacher-custom{background:#04a058;color:#fff;opacity:0.8;border:none}
+.tile-stats-teacher-custom:hover{opacity:1;box-shadow:3px 3px 3px #999;}
+
+.tile-stats-parent-custom{background:#05a6ce;color:#fff;opacity:0.8;border:none}
+.tile-stats-parent-custom:hover{opacity:1;box-shadow:3px 3px 3px #999;}
+
+.tile-stats-present-custom{background:#0073b7;color:#fff;opacity:0.8;border:none}
+.tile-stats-present-custom:hover{opacity:1;box-shadow:3px 3px 3px #999;}
+
+@media (max-width:500px) {
+  .calender_iframe{
+    height:400px;
+  }
+}

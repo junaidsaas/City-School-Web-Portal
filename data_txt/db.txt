@@ -1,0 +1,232 @@
+CREATE DATABASE ctschools;
+CREATE TABLE studentinfo
+		(	id INT AUTO_INCREMENT PRIMARY KEY,
+			stuImage TEXT,
+			regNo TEXT,
+			name TEXT,
+			fname TEXT,
+			gender TEXT,
+			class TEXT,
+			section TEXT,
+			classSecSib TEXT,
+			school TEXT,
+			nameOfSibPAF TEXT,
+			emails TEXT,
+			mobileNos TEXT,
+			stuTimeTable TEXT
+		)
+
+CREATE TABLE teacherinfo
+		(	id INT AUTO_INCREMENT PRIMARY KEY,
+			teaImage TEXT,
+			empNo TEXT,
+			tname TEXT,
+			tfname TEXT,
+			role TEXT,
+			nic TEXT,
+			dateOfBirth TEXT,
+
+			school TEXT,
+			class TEXT,
+			section TEXT,
+			subject TEXT,
+			perAddress TEXT,
+			curAddress TEXT,
+
+			emails TEXT,
+			phoneNos TEXT,
+			mobNos TEXT,
+
+			lastDegLevel TEXT,
+			lastDegTitle TEXT,
+			majorSub TEXT,
+			endIns TEXT,
+			year TEXT,
+			resultIn TEXT,
+			gpaOutIn TEXT,
+			gpa_4 TEXT,
+			gpa_5 TEXT,
+			grade TEXT,
+			percent TEXT,
+
+			empHisHeading TEXT,
+			empName TEXT,
+			design TEXT,
+			joinDate TEXT,
+			leavDate TEXT,
+			reasontoLeave TEXT,
+			teaTimeTable TEXT
+		)
+
+
+CREATE TABLE users
+		(	id INT AUTO_INCREMENT PRIMARY KEY,
+			firstName TEXT,
+			latName TEXT,
+			username TEXT,
+			password TEXT,
+			registerDate TEXT,
+			role TEXT,
+			user_img TEXT,
+			varcode TEXT,
+			refId TEXT
+		)
+
+CREATE TABLE stuattendance
+		(	id INT AUTO_INCREMENT PRIMARY KEY,
+			stuRegNo TEXT,
+			status TEXT,
+			stuRefId TEXT,
+			attDate TEXT,
+			attTime TEXT,
+			stuClass TEXT,
+			stuSection TEXT
+		)
+
+
+
+CREATE TABLE teacheratten
+		(	id INT AUTO_INCREMENT PRIMARY KEY,
+			teaRegNo TEXT,
+			status TEXT,
+			teaRefId TEXT,
+			attDate TEXT,
+			attTime TEXT,
+			teaSchool TEXT,
+			teaInTime TEXT,
+			teaOutTime TEXT
+		)
+
+
+CREATE TABLE post
+		(	id INT AUTO_INCREMENT PRIMARY KEY,
+			title TEXT,
+			message TEXT,
+			post_date TEXT,
+			post_time TEXT,
+			post_status TEXT
+		)
+
+CREATE TABLE parentInfo
+		(	id INT AUTO_INCREMENT PRIMARY KEY,
+			regNo TEXT,
+			parImage TEXT,
+			fatherName TEXT,
+			gurdianName TEXT,
+			gender TEXT,
+			occup TEXT,
+			desig TEXT,
+			organization TEXT,
+			nic TEXT,
+			school TEXT,
+			class TEXT,
+			section TEXT,
+			stuName TEXT,
+			stuRegNo TEXT,
+			phone TEXT,
+			mobNo TEXT,
+			email TEXT
+		)
+
+CREATE TABLE sectionTimeTable
+		(	id INT AUTO_INCREMENT PRIMARY KEY,
+			school TEXT,
+			class TEXT,
+			section TEXT,
+			stuTimeTable TEXT
+		)
+
+
+CREATE TABLE classlearning
+		(	id INT AUTO_INCREMENT PRIMARY KEY,
+			school TEXT,
+			class TEXT,
+			month TEXT,
+			week TEXT,
+			topic TEXT,
+			details TEXT,
+			subject TEXT,
+			file TEXT,
+			status TEXT
+		)
+
+CREATE TABLE homelearning
+		(	id INT AUTO_INCREMENT PRIMARY KEY,
+			school TEXT,
+			class TEXT,
+			month TEXT,
+			week TEXT,
+			topic TEXT,
+			details TEXT,
+			subject TEXT,
+			file TEXT,
+			totalMarks TEXT,
+			obtainedMarks TEXT,
+			status TEXT
+		)
+
+CREATE TABLE studentMarks
+		(	id INT AUTO_INCREMENT PRIMARY KEY,
+			regNo TEXT,
+			month TEXT,
+			week TEXT,
+			subject TEXT,
+			status TEXT,
+			marks TEXT,
+			stu_ref_id TEXT,
+			tea_ref_id TEXT
+		)
+
+CREATE TABLE notification
+		(	id INT AUTO_INCREMENT PRIMARY KEY,
+			title TEXT,
+			details TEXT,
+			sendDate TEXT,
+			sendTime TEXT,
+			resourceFile TEXT,
+			receiver TEXT,
+			rec_class TEXT,
+			stuRegNo TEXT,
+			teaEmpNo TEXT
+		)
+
+
+CREATE TABLE studenttest
+		(	id INT AUTO_INCREMENT PRIMARY KEY,
+			title TEXT,
+			class TEXT,
+			sub TEXT,
+			section TEXT,
+			totalMarks TEXT,
+			passingMarks TEXT,
+			description TEXT,
+			examType TEXT,
+			month TEXT,
+			year TEXT,
+			ref_id TEXT,
+			ref_role TEXT,
+			createdDate TEXT
+		)
+
+CREATE TABLE studentTestMarks
+		(	id INT AUTO_INCREMENT PRIMARY KEY,
+			obtainMarks TEXT,
+			stu_RefId TEXT,
+			stu_RegNo TEXT,
+			test_RefId TEXT,
+			teacher_refId TEXT
+		)
+
+CREATE TABLE studentsstatus
+		(	id INT AUTO_INCREMENT PRIMARY KEY,
+			subject TEXT,
+			status TEXT,
+			teacherName TEXT,
+			studentName TEXT,
+			class TEXT,
+			section TEXT,
+			stu_RefId TEXT,
+			stu_RegNo TEXT,
+			teacher_refId TEXT,
+			status_date TEXT
+		)

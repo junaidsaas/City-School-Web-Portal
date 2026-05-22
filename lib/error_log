@@ -1,0 +1,7 @@
+[19-Nov-2016 09:29:17 UTC] PHP Parse error:  syntax error, unexpected '}' in /home/pafiantr/public_html/lib/email.php on line 115
+[19-Nov-2016 09:35:25 UTC] PHP Notice:  Undefined variable: fname in /home/pafiantr/public_html/lib/email.php on line 22
+[19-Nov-2016 09:35:25 UTC] PHP Notice:  Undefined variable: lname in /home/pafiantr/public_html/lib/email.php on line 29
+[19-Nov-2016 09:35:25 UTC] PHP Notice:  Undefined variable: verification_code in /home/pafiantr/public_html/lib/email.php on line 97
+[19-Nov-2016 09:36:36 UTC] PHP Notice:  Undefined variable: fname in /home/pafiantr/public_html/lib/email.php on line 22
+[19-Nov-2016 09:36:36 UTC] PHP Notice:  Undefined variable: lname in /home/pafiantr/public_html/lib/email.php on line 29
+[19-Nov-2016 09:36:36 UTC] PHP Notice:  Undefined variable: verification_code in /home/pafiantr/public_html/lib/email.php on line 97
